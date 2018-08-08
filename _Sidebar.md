@@ -1,4 +1,5 @@
 - [Designing Exhibits](#designing-exhibits)
   - [Start with a blank slate](#start-with-a-blank-slate)
   - [Add your own content](#add-your-own-content)
-  - [Add first waypoint](#add-first-waypoint)
+  - [Save first waypoint](#save-first-waypoint)
+  - [Save more stories and waypoints](#save-more-stories-and-waypoints)
