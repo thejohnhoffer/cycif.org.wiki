@@ -106,10 +106,12 @@ Now, you have copied this text, which contains everything you've added to your w
 
 ## Finish the Stories
 
-Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Stories` label: 
+Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Waypoints` label: 
 
-![Highlight Stories](http://img.hoff.in/cycif/09.png)
+![Highlight Waypoint](http://img.hoff.in/cycif/09.png)
 
-Then, hit "backspace" or "delete" to remove the placeholder content. Take care that your cursor is now on the next line after the `Stories` label:
+Then, hit "backspace" or "delete" to remove the placeholder waypoint. Take care that your cursor is now on the next line after the `Waypoints` label:
 
-![Empty Stories](http://img.hoff.in/cycif/10.png)
+![Empty Waypoints](http://img.hoff.in/cycif/10.png)
+
+Finally, you can hit "control-P" or "command-P" to paste your custom waypoint into the file.
