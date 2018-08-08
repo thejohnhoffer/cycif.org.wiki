@@ -108,10 +108,10 @@ Now, you have copied this text, which contains everything you've added to your w
 
 Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Waypoints` label: 
 
-![Highlight Waypoint](http://img.hoff.in/cycif/09.png)
+![Highlight Waypoint](http://img.hoff.in/cycif/09.png?q=1)
 
 Then, hit "backspace" or "delete" to remove the placeholder waypoint. Take care that your cursor is now on the next line after the `Waypoints` label:
 
-![Empty Waypoints](http://img.hoff.in/cycif/10.png)
+![Empty Waypoints](http://img.hoff.in/cycif/10.png?q=1)
 
 Finally, you can hit "control-P" or "command-P" to paste your custom waypoint into the file.
