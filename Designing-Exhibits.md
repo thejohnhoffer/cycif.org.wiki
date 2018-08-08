@@ -11,7 +11,7 @@ Here, we'll show you how to write the stories. You'll see how to use the editor 
 
 ## Start with a blank slate
 
-You can start with a template written specifically for the images in your exhibit, or you can download a template that we've named [`exhibit.yaml`](http://img.hoff.in/cycif/exhibit.yaml).
+You can start with a template written specifically for the images in your exhibit, or you can [download a template](http://img.hoff.in/cycif/exhibit.yaml) that we've named `exhibit.yaml`.
 
 You can copy and rename this file for each exhibit you write. Each copy of the file stores a complete exhibit, with its own marker groups, stories, and waypoints. For now, you can save `exhibit.yaml` without changing the name.
 
