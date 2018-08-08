@@ -104,7 +104,7 @@ Now, you have copied this text, which contains everything you've added to your w
     Zoom: 56.0858
 ```
 
-## Finish the Stories
+## List the Stories
 
 Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Waypoints` label: 
 
