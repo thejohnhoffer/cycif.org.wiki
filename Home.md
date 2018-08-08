@@ -64,6 +64,6 @@ Now that you've opened the editor, you can write a new waypoint. This waypoint c
 
 ![Pick group](http://img.hoff.in/cycif/03.png)
 
-After you click, the images will update to show the new markers. Now, use your mouse, keyboard, touchscreen, or trackpad to zoom and move through the images until you find a camera position like this, which appears to highlight some FOXP3:
+After you click, the images will update to show the new markers. Now, use your mouse, keyboard, touchscreen, or trackpad to zoom and move through the images until you find a camera position like this, which appears to show some FOXP3:
 
 ![Camera Position](http://img.hoff.in/cycif/04.png)
