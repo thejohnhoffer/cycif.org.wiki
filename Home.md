@@ -1,6 +1,6 @@
 # Designing Exhibits
 
-This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a way to share CyCIF images with a web browser. It's a two-step process to make an exhibit:
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://thejohnhoffer.github.io/cycif.org/data.html). An "exhibit" is a way to share CyCIF images with a web browser. It's a two-step process to make an exhibit:
 
 1. First, you need a template, meaning:
    - A grid of CyCIF images, each using several colorized markers
@@ -46,7 +46,7 @@ Instead of empty boxes like `[]`, the real file has lists of more labels (or mor
 We label the `Stories` at the very end of the file to make it easier for you to write the list of stories. For now, we'll actually open the web browser.
 
 ## Add your own content
-You're reading this in a web browser, so can open the editor by clicking on this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
+You're reading this in a web browser, so can open the editor by clicking on this address: [https://thejohnhoffer.github.io/cycif.org/osd-exhibit?edit](https://thejohnhoffer.github.io/cycif.org/osd-exhibit?edit)
 
 In the lower right, you'll find an editor with four icons. Click the editor's IMPORT icon:
 
