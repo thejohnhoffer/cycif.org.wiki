@@ -79,3 +79,27 @@ After clicking DRAW, you can click-and-drag over the images to select a region o
 Now, use the editor to add your own name and description to connect to the waypoint with the selected a marker group, camera position, and region of interest:
 
 ![Text Editing](http://img.hoff.in/cycif/07.png)
+
+Finally, click the "COPY" icon here:
+
+![Copy Icon](http://img.hoff.in/cycif/08.png)
+
+Now, you have copied this text:
+
+```
+  - Name: My First Waypoint
+    Group: T-Cells
+    Description: |-
+      # Impressive
+
+      This is `FOXP3`
+    Overlay:
+      x: 0.1612
+      y: 0.0324
+      width: 0.0061
+      height: 0.0028
+    Pan:
+      - 0.1606
+      - 0.0358
+    Zoom: 56.0858
+```
