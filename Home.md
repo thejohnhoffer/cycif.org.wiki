@@ -1,3 +1,5 @@
+# Designing Exhibits
+
 This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a way to share CyCIF images to navigate in a web browser. It's a two-step process to make an exhibit:
 
 1. First, you need a template, meaning:
