@@ -86,7 +86,7 @@ Finally, click the "COPY" icon here:
 
 Now, you have copied this text:
 
-```
+```yaml
   - Name: My First Waypoint
     Group: T-Cells
     Description: |-
