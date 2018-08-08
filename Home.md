@@ -106,5 +106,10 @@ Now, you have copied this text, which contains everything you've added to your w
 
 ## Finish the Stories
 
+Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Stories` label: 
+
 ![Highlight Stories](http://img.hoff.in/cycif/09.png)
+
+Then, hit "backspace" or "delete" to remove the placeholder content. Your editor should look like this:
+
 ![Empty Stories](http://img.hoff.in/cycif/10.png)
