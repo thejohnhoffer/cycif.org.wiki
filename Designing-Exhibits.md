@@ -13,7 +13,31 @@ Here, we'll show you how to add stories to an existing template. You'll see how 
 
 You can start with a template written specifically for the images in your exhibit, or you can [download a template](http://img.hoff.in/cycif/exhibit.yaml) that we've named `exhibit.yaml`.
 
-You can copy and rename this file for each exhibit you write. Each copy of the file stores a complete exhibit, with its own marker groups, stories, and waypoints. For now, you can save `exhibit.yaml` without changing the name.
+You can copy and rename this file for each exhibit you write. Each copy of the file stores a complete exhibit, with its own marker groups, stories, and waypoints. For now, you can save `exhibit.yaml` without changing the name. This is a text file that follows the rules of "yaml". Yaml lets you make lists and label things. Here is some yaml:
+
+```yaml
+what yaml can do:
+  - make lists
+  - label things
+``` 
+
+We wrote a list of two things yaml can do. That list has a label: `what yaml can do`.
+
+The yaml in `exhibit.yaml` looks like this:
+
+```yaml
+Exhibit:
+  Channels: []
+  Images: []
+  Layout:
+    Grid: []
+  Groups: []
+  Stories: []
+```
+
+Instead of empty boxes like `[]`, the real file has lists of more labels (or more lists!). Whatever is written in place of all the empty boxes makes the exhibits different from each other. 
+
+You only need to worry about the very last label (called `Stories`). We label the `Stories` at the very end of the file to make it easier for you to add stories to the list. We will take a closer look at the `Stories` later.
 
 ## Add your own content
 You can open the editor at this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
