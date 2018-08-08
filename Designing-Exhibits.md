@@ -41,10 +41,10 @@ Instead of empty boxes like `[]`, the real file has lists of more labels (or mor
   Stories: []
 ```
 
-We label the `Stories` at the very end of the file to make it easier for you to write the list of stories. We will take a closer look at the `Stories` later.
+We label the `Stories` at the very end of the file to make it easier for you to write the list of stories. We will take a closer look at the `Stories` later. For now, we'll actually open the web browser.
 
 ## Add your own content
-You can open the editor at this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
+You're reading this in a web browser, so can open the editor by clicking on this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
 
 In the lower right, you'll find an editor with four icons. Click the editor's IMPORT icon:
 
