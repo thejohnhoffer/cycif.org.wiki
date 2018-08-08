@@ -137,7 +137,9 @@ Finally, you can hit "control-V" or "command-V" to paste your custom waypoint in
           Zoom: 56.0858
 ```
 
-Now, you can save `exhibit.yaml`, and you can return to [add more content](#add-your-own-content).
+Now, you can save `exhibit.yaml`, and you can return to [add more content](#add-your-own-content). If you import `exhibit.yaml` after saving with the custom waypoint, you will see the updated exhibit:
+
+![Updated Exhibit](http://img.hoff.in/cycif/11.png)
 
 ## Save More Stories and Waypoints
 
