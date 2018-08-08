@@ -104,7 +104,7 @@ Now, you have copied this text, which contains everything you've added to your w
           Zoom: 56.0858
 ```
 
-## Add first waypoint
+## Save first waypoint
 
 Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everything below the `Waypoints` label: 
 
@@ -139,7 +139,7 @@ Finally, you can hit "control-V" or "command-V" to paste your custom waypoint in
 
 Now, you can save `exhibit.yaml`, and you can return to [add more content](#add-your-own-content).
 
-## Add Stories and Waypoints
+## Save More Stories and Waypoints
 
 You could repeatedly paste each new waypoint you copy to the end of the file. Doing so will simply add more waypoints to the first story. To actually add a new story, you can add these two lines to the end of the file:
 
