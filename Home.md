@@ -82,7 +82,7 @@ Now, use the editor to add your own name and description to connect to the waypo
 
 Finally, click the "COPY" icon here:
 
-![Copy Icon](http://img.hoff.in/cycif/08.png)
+![Copy Icon](http://img.hoff.in/cycif/08.png?q=1)
 
 Now, you have copied this text:
 
