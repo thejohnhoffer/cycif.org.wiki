@@ -1,9 +1,9 @@
-This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way to share CyCIF images. There are two parts to every exhibit:
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way to share CyCIF images. An exhibit needs two authors:
 
-1. The template, which has:
+1. The template author, who provides:
    - A grid of labeled CyCIF images, each with several colorized markers
    - A colored legend labeling the markers in each image
-2. The stories, which each have:
+2. The story author, who creates:
    - A series of written descriptions, each tied to a **"waypoint"**
    - A camera position, region-of-interest, group of markers, and name for each **waypoint**
 
