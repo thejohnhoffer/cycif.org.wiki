@@ -136,3 +136,12 @@ Finally, you can hit "control-P" or "command-P" to paste your custom waypoint in
             - 0.0358
           Zoom: 56.0858
 ```
+
+Now, you can save `exhibit.yaml`, and you can return to [add more content](add-your-own-content). You could repeated paste each new waypoint you copy to the end of the file. Doing so will simply add more waypoints to the first story. To actually add a new story, you can add these two lines to the end of the file:
+
+```
+    - Name: Your Custom Story Name
+      Waypoints:
+```
+
+Every waypoint you paste after those two lines will belong to the second story, which can be called `Your Custom Story Name`. You can repeat this process as often as you like to create as many stories and as many waypoints as you can imagine.
