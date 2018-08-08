@@ -35,9 +35,13 @@ Exhibit:
   Stories: []
 ```
 
-Instead of empty boxes like `[]`, the real file has lists of more labels (or more lists!). Whatever is written in place of all the empty boxes makes the exhibits different from each other. 
+Instead of empty boxes like `[]`, the real file has lists of more labels (or more lists!). Whatever is written in place of all the empty boxes makes the exhibits different from each other. You only need to worry about the very last label:
 
-You only need to worry about the very last label (called `Stories`). We label the `Stories` at the very end of the file to make it easier for you to add stories to the list. We will take a closer look at the `Stories` later.
+```yaml
+  Stories: []
+```
+
+We label the `Stories` at the very end of the file to make it easier for you to add stories to the list. We will take a closer look at the `Stories` later.
 
 ## Add your own content
 You can open the editor at this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
