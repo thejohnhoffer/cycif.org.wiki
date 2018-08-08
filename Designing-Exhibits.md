@@ -1,4 +1,4 @@
-This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way of sharing CyCIF images. There are two parts to every exhibit:
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way to share CyCIF images. There are two parts to every exhibit:
 
 1. The template, which has:
    - A grid of labeled CyCIF images, each with several colorized markers
@@ -23,3 +23,4 @@ In the lower right, you'll find an editor with four icons. Click the editor's IM
 ![Click Icon to Import YAML](http://img.hoff.in/cycif/00.png)
 
 Navigate to the folder containing `exhibit.yaml`, and select it from the list of files in that folder.
+
