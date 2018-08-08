@@ -137,7 +137,7 @@ Finally, you can hit "control-V" or "command-V" to paste your custom waypoint in
           Zoom: 56.0858
 ```
 
-Now, you can save `exhibit.yaml`, and you can return to [add more content](add-your-own-content). You could repeated paste each new waypoint you copy to the end of the file. Doing so will simply add more waypoints to the first story. To actually add a new story, you can add these two lines to the end of the file:
+Now, you can save `exhibit.yaml`, and you can return to [add more content](add-your-own-content). You could repeatedly paste each new waypoint you copy to the end of the file. Doing so will simply add more waypoints to the first story. To actually add a new story, you can add these two lines to the end of the file:
 
 ```
     - Name: Your Custom Story Name
