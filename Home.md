@@ -75,3 +75,7 @@ Return to the editor, and click the DRAW icon, which will then turn green like t
 After clicking DRAW, you can click-and-drag over the images to select a region of interest like the rectangle shown here in green:
 
 ![Overlay](http://img.hoff.in/cycif/06.png)
+
+Now, use the editor to add your own name and description to connect to the waypoint with the selected a marker group, camera position, and region of interest:
+
+![Text Editing](http://img.hoff.in/cycif/07.png)
