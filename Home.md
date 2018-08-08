@@ -84,7 +84,7 @@ Finally, click the "COPY" icon here:
 
 ![Copy Icon](http://img.hoff.in/cycif/08.png?q=1)
 
-Now, you have copied this text:
+Now, you have copied this text, which contains everything you've added to your waypoint:
 
 ```yaml
   - Name: My First Waypoint
