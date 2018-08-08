@@ -110,6 +110,6 @@ Open `exhibit.yaml` in a text editor, scroll to the bottom, and highlight everyt
 
 ![Highlight Stories](http://img.hoff.in/cycif/09.png)
 
-Then, hit "backspace" or "delete" to remove the placeholder content. Your editor should look like this:
+Then, hit "backspace" or "delete" to remove the placeholder content. Take care that your cursor is now on the next line after the `Stories` label:
 
 ![Empty Stories](http://img.hoff.in/cycif/10.png)
