@@ -87,21 +87,21 @@ Finally, click the "COPY" icon here:
 Now, you have copied this text, which contains everything you've added to your waypoint:
 
 ```yaml
-    - Name: My First Waypoint
-      Group: T-Cells
-      Description: |-
-        # Impressive
+        - Name: My First Waypoint
+          Group: T-Cells
+          Description: |-
+            # Impressive
 
-        This is `FOXP3`
-      Overlay:
-        x: 0.1612
-        y: 0.0324
-        width: 0.0061
-        height: 0.0028
-      Pan:
-        - 0.1606
-        - 0.0358
-      Zoom: 56.0858
+            This is `FOXP3`
+          Overlay:
+            x: 0.1612
+            y: 0.0324
+            width: 0.0061
+            height: 0.0028
+          Pan:
+            - 0.1606
+            - 0.0358
+          Zoom: 56.0858
 ```
 
 ## List the Stories
@@ -114,4 +114,25 @@ Then, hit "backspace" or "delete" to remove the placeholder waypoint. Take care 
 
 ![Empty Waypoints](http://img.hoff.in/cycif/10.png?q=1)
 
-Finally, you can hit "control-P" or "command-P" to paste your custom waypoint into the file.
+Finally, you can hit "control-P" or "command-P" to paste your custom waypoint into the file. Your stories should now look like this:
+
+```
+  Stories:
+    - Name: Story
+      Waypoints:
+        - Name: My First Waypoint
+          Group: T-Cells
+          Description: |-
+            # Impressive
+
+            This is `FOXP3`
+          Overlay:
+            x: 0.1612
+            y: 0.0324
+            width: 0.0061
+            height: 0.0028
+          Pan:
+            - 0.1606
+            - 0.0358
+          Zoom: 56.0858
+```
