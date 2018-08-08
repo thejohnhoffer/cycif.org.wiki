@@ -103,3 +103,8 @@ Now, you have copied this text, which contains everything you've added to your w
       - 0.0358
     Zoom: 56.0858
 ```
+
+## Finish the Stories
+
+![Highlight Stories](http://img.hoff.in/cycif/09.png)
+![Empty Stories](http://img.hoff.in/cycif/10.png)
