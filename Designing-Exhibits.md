@@ -7,7 +7,7 @@ This page shows you how to write your own "exhibit" like the ones found on [CyCI
    - A series of written descriptions, each tied to a **"waypoint"**
    - A camera position, region-of-interest, group of markers, and name for each **waypoint**
 
-Here, we'll show you how to write the stories. The editor at CyCIF.org makes it easy to move around the camera, highlight groups of markers, and select a region of interest. That leaves you with more time to focus on the actual descriptions and the logic behind a series of waypoints in a story.
+Here, we'll show you how to write the stories. You'll see how to use the editor at CyCIF.org to move around the camera, highlight groups of markers, and select a region of interest. Once you know that, you can focus on writing the actual descriptions and the logic behind a series of waypoints in a story.
 
 ## Start with a blank slate
 
