@@ -1,0 +1,25 @@
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way of sharing CyCIF images. There are two parts to every exhibit:
+
+1. The template, which has:
+   - A grid of labeled CyCIF images, each with several colorized markers
+   - A colored legend labeling the markers in each image
+2. The stories, which each have:
+   - A series of written descriptions, each tied to a **"waypoint"**
+   - A camera position, region-of-interest, group of markers, and name for each **waypoint**
+
+Here, we'll show you how to write the stories. The editor at CyCIF.org makes it easy to move around the camera, highlight groups of markers, and select a region of interest. That leaves you with more time to focus on the actual descriptions and the logic behind a series of waypoints in a story.
+
+## Start with a blank slate
+
+Maybe someone has given you an empty exhibit, or you can download one that we've named [`exhibit.yaml`](http://img.hoff.in/cycif/exhibit.yaml).
+
+You can copy and rename this file for each exhibit you write. Each copy of the file stores a complete exhibit, with its own marker groups, stories, and waypoints. For now, you can save `exhibit.yaml` without changing the name.
+
+## Add your own content
+You can open the editor at this address: [https://www.cycif.org/osd-exhibit?edit](https://www.cycif.org/osd-exhibit?edit)
+
+In the lower right, you'll find an editor with four icons. Click the editor's IMPORT icon:
+
+![Click Icon to Import YAML](http://img.hoff.in/cycif/00.png)
+
+Download the 
