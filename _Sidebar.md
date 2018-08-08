@@ -1,3 +1,4 @@
 - [Designing Exhibits](#designing-exhibits)
   - [Start with a blank slate](#start-with-a-blank-slate)
   - [Add your own content](#add-your-own-content)
+  - [List the stories](#list-the-stories)
