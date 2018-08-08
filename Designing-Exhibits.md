@@ -1,13 +1,13 @@
-This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a way to share CyCIF images to navigate in a web browser. An exhibit needs two authors:
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a way to share CyCIF images to navigate in a web browser. It's a two-step process to make an exhibit:
 
-1. The template author, who provides:
+1. First, you need a template, meaning:
    - A grid of CyCIF images, each using several colorized markers
    - A colored legend labeling the markers in each image
-2. The story author, who creates:
+2. Then, you write the stories, which each have:
    - A series of written descriptions, each tied to a **"waypoint"**
    - A camera position, region-of-interest, group of markers, and name for each **waypoint**
 
-Here, we'll show you how to write the stories. You'll see how to use the editor at CyCIF.org to move around the camera, highlight groups of markers, and select a region of interest. Once you know that, you can focus on writing the descriptions and the logic behind a series of waypoints in a story.
+Here, we'll show you how to add stories to an existing template. You'll see how to use the editor at CyCIF.org to move around the camera, highlight groups of markers, and select a region of interest. Once you know that, you can focus on writing the descriptions and the logic behind a series of waypoints in a story.
 
 ## Start with a blank slate
 
