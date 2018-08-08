@@ -52,6 +52,6 @@ In the lower right, you'll find an editor with four icons. Click the editor's IM
 
 ![Click Icon to Import YAML](http://img.hoff.in/cycif/00.png)
 
-Navigate to the folder containing `exhibit.yaml`, and select it from the list of files in that folder. Once you open the file, you'll see there's nothing in the bottom-right pane. Open the editor by clicking the "EDIT" tab:
+Navigate to the folder where you downloaded `exhibit.yaml`, and select it from the list of files in that folder. Once you open the file, you'll see there's nothing in the bottom-right pane. Open the editor by clicking the "EDIT" tab:
 
 ![Click Icon to Import YAML](http://img.hoff.in/cycif/01.png)
