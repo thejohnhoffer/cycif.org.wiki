@@ -114,7 +114,7 @@ Then, hit "backspace" or "delete" to remove the placeholder waypoint. Take care 
 
 ![Empty Waypoints](http://img.hoff.in/cycif/10.png?q=1)
 
-Finally, you can hit "control-P" or "command-P" to paste your custom waypoint into the file. Your stories should now look like this:
+Finally, you can hit "control-V" or "command-V" to paste your custom waypoint into the file. Your stories should now look like this:
 
 ```yaml
   Stories:
