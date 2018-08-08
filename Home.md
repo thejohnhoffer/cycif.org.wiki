@@ -71,3 +71,7 @@ After you click, the images will update to show the new markers. Now, use your m
 Return to the editor, and click the DRAW icon, which will then turn green like this:
 
 ![Draw Icon](http://img.hoff.in/cycif/05.png)
+
+After clicking DRAW, you can click-and-drag over the images to select a region of interest like this:
+
+![Overlay](http://img.hoff.in/cycif/06.png)
