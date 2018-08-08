@@ -169,4 +169,4 @@ Here would be the structure of three stories each with one waypoint:
         ...
 ```
 
-In these examples, each `...` would contain text pasted from the exhibit editor.
+In these examples, you would replace each `...` with text that you paste from the exhibit editor.
