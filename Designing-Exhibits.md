@@ -1,4 +1,4 @@
-This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a fancy way to share CyCIF images. An exhibit needs two authors:
+This page shows you how to write your own "exhibit" like the ones found on [CyCIF.org](https://www.cycif.org/data.html). An "exhibit" is a way to share CyCIF images to navigate in a web browser. An exhibit needs two authors:
 
 1. The template author, who provides:
    - A grid of labeled CyCIF images, each with several colorized markers
