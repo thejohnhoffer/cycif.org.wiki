@@ -145,3 +145,28 @@ Now, you can save `exhibit.yaml`, and you can return to [add more content](add-y
 ```
 
 Every waypoint you paste after those two lines will belong to the second story, which can be called `Your Custom Story Name`. You can repeat this process as often as you like to create as many stories and as many waypoints as you can imagine.
+
+Here would be the structure of one story with three waypoints:
+
+```yaml
+    - Name: Story #1
+      Waypoints:
+        ...
+        ...
+        ...
+```
+
+Here would be the structure of three stories each with one waypoint:
+```yaml
+    - Name: Story #1
+      Waypoints:
+        ...
+    - Name: Story #2
+      Waypoints:
+        ...
+    - Name: Story #3
+      Waypoints:
+        ...
+```
+
+In these examples, each `...` would contain text pasted from the exhibit editor.
