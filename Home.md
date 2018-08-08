@@ -23,7 +23,7 @@ what yaml can do:
   - label things
 ``` 
 
-We wrote a list of two things yaml can do. That list has a label: `what yaml can do`.
+We wrote a list of two things yaml can do. That list is labeled `what yaml can do`.
 
 The yaml in `exhibit.yaml` looks like this:
 
